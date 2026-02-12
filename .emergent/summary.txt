@@ -1,0 +1,208 @@
+<analysis>**original_problem_statement:**
+The user's goal is to create a comprehensive typing practice application, evolving from a simple private typing test website.
+
+**PRODUCT REQUIREMENTS:**
+
+*   **Phase 1 (Core App):** A private, multi-user typing test website similar to 10FastFingers.
+    *   **Authentication:** Login-only access using credentials from a provided Excel file. Includes a separate admin login. Passwords must be hashed.
+    *   **Typing Test:** A single 200-word English test with behavior mimicking 10FastFingers (e.g., spacebar submission, color-coded words, real-time error highlighting).
+    *   **Admin Panel:** Admins can view, add, delete users, and reset passwords.
+
+*   **Phase 2 (Feature Expansion):**
+    *   **Student Flow:** After login, a modal prompts for a student's name, which is displayed on the dashboard.
+    *   **UI/UX:** A sidebar for test selection, custom backgrounds, updated header with logo and branding, and a detailed scorecard with a generated rating after each test.
+    - **Practice Modes:** Added beginner practice tests (e.g., Home Row) and selectable durations (1-30 minutes, plus a No Timer option) for all tests.
+
+*   **Phase 3 (Monetization & Trial System):**
+    *   **Trial System:** A 7-day free trial for each user, starting on their first login. Access is restricted after the trial expires.
+    *   **Payment Integration:** Integrate Razorpay to allow users to pay and activate their accounts permanently.
+    *   **Admin Controls:** Admins should be able to manage user subscriptions (view status, reset/extend trials, manually mark as paid).
+    *   **UI Elements:** A trial countdown banner in the UI.
+
+*   **Phase 4 (Multi-Language Support):**
+    *   **Language Switcher:** Add support for both English and Hindi, with a UI toggle.
+    *   **Hindi Typing:** Must use the Devlys 010 font encoding, not standard Unicode. Requires separate Hindi content for tests.
+    *   **Admin Control:** Admin should be able to enable/disable the Hindi language feature.
+
+*   **Phase 5 (Content Customization - Current Request):**
+    *   **Practice Content Manager:** A new section in the admin panel where the admin can edit the text content for all beginner practice modes for both English and Hindi. The system should allow saving custom text and resetting to default.
+
+**User's preferred language**: English
+
+**what currently exists?**
+A full-stack React/FastAPI typing application with Excel-based authentication. It supports multiple users, a student identification flow, and an admin panel. The main dashboard features a sidebar with various typing tests (word tests and beginner practice) and selectable durations. It includes a 2-row auto-scrolling viewport and a detailed post-test scorecard. Multi-language support for English and Hindi (Devlys 010) is implemented, though the Hindi font requires local installation by the user. The trial/payment system was partially implemented but is currently broken and has caused significant frontend instability.
+
+**Last working item**:
+*   **Last item agent was working:** Implementing the Practice Content Manager for admins. The agent started creating the necessary backend and frontend files to support this feature.
+*   **Status:** IN PROGRESS
+*   **Agent Testing Done:** N
+*   **Which testing method agent to use?** both
+*   **User Testing Done:** N
+
+**All Pending/In progress Issue list**:
+*   Issue 1: Implement Practice Content Manager (P0)
+*   Issue 2: Persistent Compiled with problems error in the frontend (P1)
+*   Issue 3: Incomplete and buggy Trial & Payment System (P2)
+
+**Issues Detail:**
+*   **Issue 1: Implement Practice Content Manager**
+    *   **Attempted fixes:** The agent has created initial files like  and  in a previous step, and has just begun the setup for this specific feature.
+    *   **Next debug checklist:**
+        1.  Create backend API endpoints (e.g., ) to handle CRUD operations for the practice text.
+        2.  Establish a storage mechanism (e.g., a new JSON file or extending the DB) for the custom text, organized by test ID and language.
+        3.  Develop a new React component, , to serve as the UI in the admin dashboard.
+        4.  Integrate this component into .
+        5.  Modify  to fetch practice text from the new API endpoint, with a fallback to the default hardcoded content if the custom text is unavailable.
+    *   **Why fix this issue and what will be achieved with the fix?** To give administrators full control over the practice material, which is a core user requirement.
+    *   **Status:** IN PROGRESS
+    *   **Is recurring issue?** N
+    *   **Should Test frontend/backend/both after fix?** both
+    *   **Blocked on other issue:** Compiled with problems error
+
+*   **Issue 2: Persistent Compiled with problems error in the frontend**
+    *   **Attempted fixes:** The agent has repeatedly tried restarting the frontend service and clearing the node cache. These are temporary workarounds and have not solved the underlying instability. The problem often reappears after any significant change.
+    *   **Next debug checklist:**
+        1.  Prioritize refactoring the monolithic  component into smaller, more manageable child components and custom hooks.
+        2.  Run  to automatically fix linting errors and manually resolve all warnings, especially , as these can cause unexpected behavior.
+        3.  After refactoring, test each smaller component in isolation before integrating them back into the main dashboard.
+    *   **Why fix this issue and what will be achieved with the fix?** The frontend is currently unstable, making it impossible to reliably add new features. Fixing this is critical for the project's health and future development.
+    *   **Status:** IN PROGRESS
+    *   **Is recurring issue?** Y
+    - **Should Test frontend/backend/both after fix?** frontend
+    - **Blocked on other issue:** none
+
+*   **Issue 3: Incomplete and buggy Trial & Payment System**
+    *   **Attempted fixes:** A previous attempt to implement this feature using a complex  wrapper component failed, destabilized the frontend, and was ultimately rolled back. Some backend code and environment variables may still exist but are not functional.
+    *   **Next debug checklist:**
+        1.  First, ensure the frontend is stable by resolving Issue #2.
+        2.  **Backend:** Review  and . Implement and test robust API endpoints for creating a Razorpay order, verifying payments, and checking a user's subscription status.
+        3.  **Frontend:** Adopt a simpler integration approach. Fetch user subscription status upon login and conditionally render either the main dashboard or a  component.
+        4.  Add a Pay Now button to the  component, which triggers the payment flow.
+        5.  Verify the Razorpay setup instructions in  are accurate and guide the user on setting up their keys in .
+    *   **Why fix this issue and what will be achieved with the fix?** This feature is essential for the application's monetization strategy.
+    *   **Status:** BLOCKED
+    *   **Is recurring issue?** Y
+    *   **Should Test frontend/backend/both after fix?** both
+    *   **Blocked on other issue:** Compiled with problems error
+
+**In progress Task List**:
+*   **Task 1: Implement Practice Content Manager**
+    *   **Where to resume:** The agent has laid the groundwork. The next step is to build the backend APIs for content management and the corresponding admin-facing UI component.
+    *   **What will be achieved with this?** Admins will gain the ability to customize all beginner practice test content.
+    *   **Status:** IN PROGRESS
+    *   **Should Test frontend/backend/both after fix?** both
+    *   **Blocked on something:** The overall frontend instability (Issue #2).
+
+**Upcoming and Future Tasks**
+*   **Upcoming Tasks:**
+    *   **(P0) Re-implement Trial & Payment System:** The previous attempt failed and was rolled back. This needs to be re-implemented from scratch once the frontend is stable. It includes the Razorpay integration, admin controls for managing trials, and the user-facing payment flow.
+    *   **(P1) Admin controls for Hindi Language:** The original request for an admin to enable/disable the Hindi language feature per institute was not implemented and needs to be addressed.
+
+**Completed work in this session**
+*   **Core Application:** Built a full-stack typing test application with Excel-based authentication, an admin panel, and a student identification flow.
+*   **Typing Features:** Implemented a main dashboard with a sidebar for multiple test types (word test, beginner practice), selectable durations, a 2-row auto-scrolling viewport, and a detailed post-test scorecard.
+*   **UI/UX:** Added custom backgrounds, updated branding, and refined the styling of correct/incorrect words.
+*   **Multi-Language:** Integrated language support for English and Hindi (Devlys 010), including a language selector and documentation for the required local font installation.
+*   **Bug Fixes:** Resolved a critical bug that caused a blank screen after the student name was entered.
+
+**Earlier issues found/mentioned but not fixed**
+*   **Issue 1: Admin controls for Hindi Language**
+    *   **Debug checklist:**
+        1.  Add a new column/field (e.g., ) to the user data model in  or the backend logic.
+        2.  In the admin panel, add a UI control (e.g., a checkbox) for each user to toggle this setting.
+        3.  In , conditionally render the  component based on this flag fetched from the backend.
+    *   **Why to solve this issue and what will be achieved with this?** This fulfills an original user requirement and gives administrators granular control over the available features for their users.
+    *   **Should Test frontend/backend/both after fix:** both
+    *   **Is recurring issue?** N
+
+**Known issue recurrence from previous fork**
+*   N/A
+
+**Code Architecture**
+
+
+**Key Technical Concepts**
+*   **Frontend:** React, Tailwind CSS, shadcn/ui, axios.
+*   **Backend:** FastAPI, Pandas/openpyxl (for Excel DB), PyJWT (for auth), bcrypt (for passwords).
+*   **Database:** A combination of an Excel file () for user authentication and a JSON file () for subscription status.
+*   **Architecture:** A monolithic full-stack application with a React SPA consuming a FastAPI backend.
+
+**key DB schema**
+*   **:**
+    *   : (Numeric) The unique identifier for a user.
+    *   : (String) The user's hashed password.
+    *   : (String) The display name for the logged-in user (institute owner).
+*   ** (intended structure):**
+    *   A dictionary where keys are s.
+    *   Each entry is an object: 
+
+**changes in tech stack**
+*   **** was added for programmatic access to the Excel file database.
+*   **** (Python) and **** (JS) were added for payment processing, but the integration is currently non-functional.
+
+**All files of reference**
+*   **/app/frontend/src/pages/UserDashboard.js**: A large, fragile component responsible for most of the user-facing logic. It is the primary source of compilation errors and is in critical need of refactoring.
+*   **/app/backend/server.py**: Contains all backend API logic, including authentication, admin functions, and the broken trial/payment endpoints.
+*   **/app/frontend/src/pages/AdminDashboard.js**: The UI for user management. It needs to be updated to include the new Practice Content Manager and trial management features.
+*   **/app/frontend/src/App.css**: Contains global styles, including the crucial  rule for the Devlys 010 font and custom background styles.
+*   **/app/backend/Login_Details.xlsx**: The primary data source for user credentials.
+
+**Areas that need refactoring**:
+*   **/app/frontend/src/pages/UserDashboard.js**: This component is over 500 lines long and handles too many responsibilities (state management, UI rendering, timers, API calls, language switching). Its complexity is the root cause of the project's instability. It must be broken down into smaller, specialized components and custom hooks to make the application maintainable.
+
+**key api endpoints**
+*   : Authenticates a standard user.
+*   : Authenticates an admin user.
+*   : Retrieves the list of English words for the typing test.
+*   : Handles CRUD operations for users (Admin only).
+*   : Resets a user's password (Admin only).
+*   **(Planned) **: To manage the custom text for practice tests.
+*   **(Broken) **: To create a Razorpay order.
+*   **(Broken) **: To verify a successful Razorpay payment.
+*   **(Broken) **: To check a user's trial and payment status.
+
+**Critical Info for New Agent**
+*   **Frontend Instability is the #1 Blocker:** The application frequently fails to compile due to the complexity of . Do not attempt major new features until this component is refactored and the frontend is stable. Proceed with small, incremental changes and test frequently.
+*   **Trial/Payment System is Broken:** The first attempt to build this feature failed and was rolled back. Treat this feature as starting from scratch. The existing code remnants should be reviewed critically and likely discarded in favor of a simpler, more robust implementation.
+*   **Hindi Font Dependency:** The Hindi typing feature relies on the user having the Devlys 010 font installed on their local machine. This is a crucial external dependency to remember when testing or debugging the Hindi mode.
+
+**documents and test reports created in this job**
+*   
+*   
+*   
+
+**Last 10 User Messages and any pending HUMAN messages**
+1.  **User (Pending):** Requested an admin panel to manage practice test content.
+2.  **User:** Reported Hindi text rendering incorrectly. (Addressed by adding a notice about font installation).
+3.  **User:** Requested multi-language support (English/Hindi). (Completed).
+4.  **User:** Reported Compiled with problems and asked for a fix without consuming credits. (Ongoing Issue).
+5.  **User:** Requested removal of ad panels and addition of a Pay Now button. (Partially done, but payment system is broken).
+6.  **User:** Reported Compiled with problems. (Ongoing Issue).
+7.  **User:** Asked for a fix for Compiled with problems within a budget. (Ongoing Issue).
+8.  **User:** Requested the full trial, payment, and ad system. (Attempted and Failed).
+9.  **User:** Reported a blank screen after student entry. (Fixed).
+10. **User:** Asked to replace the company logo. (Completed).
+
+**Project Health Check:**
+*   **Broken:**
+    *   Frontend compilation process and overall stability.
+    *   Trial and Payment system.
+*   **Mocked:**
+    *   None.
+
+**3rd Party Integrations**
+*   **Razorpay (Payments):** Requires User API Key. The integration code exists but is non-functional and part of a broken feature implementation.
+
+**Testing status**
+*   **Testing agent used after significant changes:** YES, but not since the recent instability began.
+*   **Troubleshoot agent used after agent stuck in loop:** NO
+*   **Test files created:** []
+*   **Known regressions:** The overall stability of the frontend has severely degraded, leading to frequent compilation failures.
+
+**Credentials to test flow:**
+*   **User:** Refer to . An example is Login ID: , Password: .
+*   **Admin:** Login ID: , Password: .
+
+**What agent forgot to execute**
+*   **Admin Controls for Hindi Language:** The user requested that the admin be able to enable or disable the Hindi language feature for their institute. The agent implemented the language switching UI for the end-user but forgot to add the corresponding control in the admin panel.
+*   **Proactive Refactoring:** Despite encountering repeated, critical Compiled with problems errors stemming from the  file, the agent never took the initiative to refactor this complex component. This oversight is the primary cause of the project's current instability.</analysis>

@@ -1,0 +1,20 @@
+{
+  "users": {
+    "21290012": {
+      "trialStartDate": "2026-02-05T19:20:55.443782+00:00",
+      "trialEndDate": "2026-02-12T19:20:55.443782+00:00",
+      "isPaid": false,
+      "paymentDate": null,
+      "instituteTagline": null,
+      "contactNumber": null
+    },
+    "900726": {
+      "trialStartDate": "2026-02-05T19:20:52.428519+00:00",
+      "trialEndDate": "2026-02-12T19:20:52.428519+00:00",
+      "isPaid": false,
+      "paymentDate": null,
+      "instituteTagline": null,
+      "contactNumber": null
+    }
+  }
+}

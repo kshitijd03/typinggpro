@@ -1,0 +1,484 @@
+{
+  "logs": [
+    {
+      "id": "1",
+      "login_id": "900726",
+      "user_name": "Kshitij Dhameja",
+      "login_time": "2026-02-09T17:05:54.115720+00:00",
+      "logout_time": null,
+      "last_activity": "2026-02-09T17:05:54.995281+00:00",
+      "duration": null,
+      "status": "active"
+    },
+    {
+      "id": "2",
+      "login_id": "admink",
+      "user_name": "Admin",
+      "login_time": "2026-02-09T17:06:12.354085+00:00",
+      "logout_time": null,
+      "last_activity": "2026-02-09T17:06:12.354091+00:00",
+      "duration": null,
+      "status": "active"
+    },
+    {
+      "id": "3",
+      "login_id": "900726",
+      "user_name": "Kshitij Dhameja",
+      "login_time": "2026-02-09T17:06:34.869032+00:00",
+      "logout_time": null,
+      "last_activity": "2026-02-09T17:06:34.869040+00:00",
+      "duration": null,
+      "status": "active"
+    },
+    {
+      "id": "4",
+      "login_id": "900726",
+      "user_name": "Kshitij Dhameja",
+      "login_time": "2026-02-09T17:07:05.290941+00:00",
+      "logout_time": null,
+      "last_activity": "2026-02-09T17:07:05.290948+00:00",
+      "duration": null,
+      "status": "active"
+    },
+    {
+      "id": "5",
+      "login_id": "admink",
+      "user_name": "Admin",
+      "login_time": "2026-02-09T17:07:37.053367+00:00",
+      "logout_time": null,
+      "last_activity": "2026-02-09T17:07:37.053374+00:00",
+      "duration": null,
+      "status": "active"
+    },
+    {
+      "id": "6",
+      "login_id": "900726",
+      "user_name": "Kshitij Dhameja",
+      "login_time": "2026-02-09T17:08:08.532458+00:00",
+      "logout_time": null,
+      "last_activity": "2026-02-09T17:08:08.532466+00:00",
+      "duration": null,
+      "status": "active"
+    },
+    {
+      "id": "7",
+      "login_id": "admink",
+      "user_name": "Admin",
+      "login_time": "2026-02-09T17:10:53.132549+00:00",
+      "logout_time": null,
+      "last_activity": "2026-02-09T17:10:53.132557+00:00",
+      "duration": null,
+      "status": "active"
+    },
+    {
+      "id": "8",
+      "login_id": "admink",
+      "user_name": "Admin",
+      "login_time": "2026-02-09T17:11:22.696548+00:00",
+      "logout_time": "2026-02-09T17:11:23.583460+00:00",
+      "last_activity": "2026-02-09T17:11:22.696555+00:00",
+      "duration": "00:00:00",
+      "status": "completed"
+    },
+    {
+      "id": "9",
+      "login_id": "admink",
+      "user_name": "Admin",
+      "login_time": "2026-02-09T17:11:24.474792+00:00",
+      "logout_time": null,
+      "last_activity": "2026-02-09T17:11:25.188867+00:00",
+      "duration": null,
+      "status": "active"
+    },
+    {
+      "id": "10",
+      "login_id": "admink",
+      "user_name": "Admin",
+      "login_time": "2026-02-09T17:11:48.036736+00:00",
+      "logout_time": null,
+      "last_activity": "2026-02-09T17:11:48.036742+00:00",
+      "duration": null,
+      "status": "active"
+    },
+    {
+      "id": "11",
+      "login_id": "admink",
+      "user_name": "Admin",
+      "login_time": "2026-02-09T17:12:48.155716+00:00",
+      "logout_time": "2026-02-09T17:12:49.022496+00:00",
+      "last_activity": "2026-02-09T17:12:48.155723+00:00",
+      "duration": "00:00:00",
+      "status": "completed"
+    },
+    {
+      "id": "12",
+      "login_id": "admink",
+      "user_name": "Admin",
+      "login_time": "2026-02-09T17:12:50.731831+00:00",
+      "logout_time": null,
+      "last_activity": "2026-02-09T17:12:51.374495+00:00",
+      "duration": null,
+      "status": "active"
+    },
+    {
+      "id": "13",
+      "login_id": "900726",
+      "user_name": "Kshitij Dhameja",
+      "login_time": "2026-02-09T17:12:52.899138+00:00",
+      "logout_time": null,
+      "last_activity": "2026-02-09T17:12:53.590113+00:00",
+      "duration": null,
+      "status": "active"
+    },
+    {
+      "id": "14",
+      "login_id": "admink",
+      "user_name": "Admin",
+      "login_time": "2026-02-09T17:12:54.447804+00:00",
+      "logout_time": null,
+      "last_activity": "2026-02-09T17:12:54.447811+00:00",
+      "duration": null,
+      "status": "active"
+    },
+    {
+      "id": "15",
+      "login_id": "900726",
+      "user_name": "Kshitij Dhameja",
+      "login_time": "2026-02-09T17:12:57.024200+00:00",
+      "logout_time": null,
+      "last_activity": "2026-02-09T17:12:57.024208+00:00",
+      "duration": null,
+      "status": "active"
+    },
+    {
+      "id": "16",
+      "login_id": "admink",
+      "user_name": "Admin",
+      "login_time": "2026-02-09T17:12:58.536648+00:00",
+      "logout_time": null,
+      "last_activity": "2026-02-09T17:12:58.536654+00:00",
+      "duration": null,
+      "status": "active"
+    },
+    {
+      "id": "17",
+      "login_id": "admink",
+      "user_name": "Admin",
+      "login_time": "2026-02-09T17:13:00.287597+00:00",
+      "logout_time": null,
+      "last_activity": "2026-02-09T17:13:00.287605+00:00",
+      "duration": null,
+      "status": "active"
+    },
+    {
+      "id": "18",
+      "login_id": "admink",
+      "user_name": "Admin",
+      "login_time": "2026-02-09T17:13:01.981658+00:00",
+      "logout_time": null,
+      "last_activity": "2026-02-09T17:13:01.981665+00:00",
+      "duration": null,
+      "status": "active"
+    },
+    {
+      "id": "19",
+      "login_id": "900726",
+      "user_name": "Kshitij Dhameja",
+      "login_time": "2026-02-09T17:13:04.378506+00:00",
+      "logout_time": null,
+      "last_activity": "2026-02-09T17:13:04.378513+00:00",
+      "duration": null,
+      "status": "active"
+    },
+    {
+      "id": "20",
+      "login_id": "admink",
+      "user_name": "Admin",
+      "login_time": "2026-02-09T17:13:05.877636+00:00",
+      "logout_time": null,
+      "last_activity": "2026-02-09T17:13:05.877643+00:00",
+      "duration": null,
+      "status": "active"
+    },
+    {
+      "id": "21",
+      "login_id": "admink",
+      "user_name": "Admin",
+      "login_time": "2026-02-09T17:13:07.584365+00:00",
+      "logout_time": null,
+      "last_activity": "2026-02-09T17:13:07.584371+00:00",
+      "duration": null,
+      "status": "active"
+    },
+    {
+      "id": "22",
+      "login_id": "900726",
+      "user_name": "Kshitij Dhameja",
+      "login_time": "2026-02-09T17:13:09.095920+00:00",
+      "logout_time": null,
+      "last_activity": "2026-02-09T17:13:09.095928+00:00",
+      "duration": null,
+      "status": "active"
+    },
+    {
+      "id": "23",
+      "login_id": "admink",
+      "user_name": "Admin",
+      "login_time": "2026-02-09T17:13:11.276279+00:00",
+      "logout_time": null,
+      "last_activity": "2026-02-09T17:13:11.276285+00:00",
+      "duration": null,
+      "status": "active"
+    },
+    {
+      "id": "24",
+      "login_id": "900726",
+      "user_name": "Kshitij Dhameja",
+      "login_time": "2026-02-09T17:13:13.618813+00:00",
+      "logout_time": null,
+      "last_activity": "2026-02-09T17:13:13.618822+00:00",
+      "duration": null,
+      "status": "active"
+    },
+    {
+      "id": "25",
+      "login_id": "admink",
+      "user_name": "Admin",
+      "login_time": "2026-02-09T17:13:16.198147+00:00",
+      "logout_time": null,
+      "last_activity": "2026-02-09T17:13:16.198153+00:00",
+      "duration": null,
+      "status": "active"
+    },
+    {
+      "id": "26",
+      "login_id": "admink",
+      "user_name": "Admin",
+      "login_time": "2026-02-09T17:13:19.841479+00:00",
+      "logout_time": null,
+      "last_activity": "2026-02-09T17:13:19.841486+00:00",
+      "duration": null,
+      "status": "active"
+    },
+    {
+      "id": "27",
+      "login_id": "admink",
+      "user_name": "Admin",
+      "login_time": "2026-02-09T17:13:21.363015+00:00",
+      "logout_time": null,
+      "last_activity": "2026-02-09T17:13:21.363022+00:00",
+      "duration": null,
+      "status": "active"
+    },
+    {
+      "id": "28",
+      "login_id": "admink",
+      "user_name": "Admin",
+      "login_time": "2026-02-09T17:13:56.842234+00:00",
+      "logout_time": null,
+      "last_activity": "2026-02-09T17:13:56.842240+00:00",
+      "duration": null,
+      "status": "active"
+    },
+    {
+      "id": "29",
+      "login_id": "admink",
+      "user_name": "Admin",
+      "login_time": "2026-02-09T17:14:30.334018+00:00",
+      "logout_time": null,
+      "last_activity": "2026-02-09T17:14:30.334025+00:00",
+      "duration": null,
+      "status": "active"
+    },
+    {
+      "id": "30",
+      "login_id": "900726",
+      "user_name": "Kshitij Dhameja",
+      "login_time": "2026-02-09T17:15:03.851856+00:00",
+      "logout_time": null,
+      "last_activity": "2026-02-09T17:15:03.851863+00:00",
+      "duration": null,
+      "status": "active"
+    },
+    {
+      "id": "31",
+      "login_id": "900726",
+      "user_name": "Kshitij Dhameja",
+      "login_time": "2026-02-09T17:15:39.642172+00:00",
+      "logout_time": null,
+      "last_activity": "2026-02-09T17:15:39.642179+00:00",
+      "duration": null,
+      "status": "active"
+    },
+    {
+      "id": "32",
+      "login_id": "admink",
+      "user_name": "Admin",
+      "login_time": "2026-02-09T17:16:19.375446+00:00",
+      "logout_time": null,
+      "last_activity": "2026-02-09T17:16:19.375453+00:00",
+      "duration": null,
+      "status": "active"
+    },
+    {
+      "id": "33",
+      "login_id": "21290012",
+      "user_name": "Sharma Computers",
+      "login_time": "2026-02-09T17:25:03.436364+00:00",
+      "logout_time": "2026-02-09T17:28:17.130644+00:00",
+      "last_activity": "2026-02-09T17:28:05.229357+00:00",
+      "duration": "00:03:13",
+      "status": "completed"
+    },
+    {
+      "id": "34",
+      "login_id": "admink",
+      "user_name": "Admin",
+      "login_time": "2026-02-09T17:28:21.544146+00:00",
+      "logout_time": null,
+      "last_activity": "2026-02-09T17:28:21.544152+00:00",
+      "duration": null,
+      "status": "active"
+    },
+    {
+      "id": "35",
+      "login_id": "21290012",
+      "user_name": "Sharma Computers",
+      "login_time": "2026-02-09T17:29:14.119961+00:00",
+      "logout_time": "2026-02-09T17:29:18.695703+00:00",
+      "last_activity": "2026-02-09T17:29:14.119970+00:00",
+      "duration": "00:00:04",
+      "status": "completed"
+    },
+    {
+      "id": "36",
+      "login_id": "admink",
+      "user_name": "Admin",
+      "login_time": "2026-02-09T17:29:22.537947+00:00",
+      "logout_time": null,
+      "last_activity": "2026-02-09T17:29:22.537954+00:00",
+      "duration": null,
+      "status": "active"
+    },
+    {
+      "id": "37",
+      "login_id": "21290012",
+      "user_name": "Sharma Computers",
+      "login_time": "2026-02-09T17:29:37.844904+00:00",
+      "logout_time": "2026-02-09T17:37:41.384940+00:00",
+      "last_activity": "2026-02-09T17:37:38.805887+00:00",
+      "duration": "00:08:03",
+      "status": "completed"
+    },
+    {
+      "id": "38",
+      "login_id": "21290012",
+      "user_name": "Sharma Computers",
+      "login_time": "2026-02-09T17:37:51.879557+00:00",
+      "logout_time": "2026-02-09T17:47:59.860754+00:00",
+      "last_activity": "2026-02-09T17:47:42.094803+00:00",
+      "duration": "00:10:07",
+      "status": "completed"
+    },
+    {
+      "id": "39",
+      "login_id": "admink",
+      "user_name": "Admin",
+      "login_time": "2026-02-09T17:48:05.227638+00:00",
+      "logout_time": null,
+      "last_activity": "2026-02-09T17:48:05.227646+00:00",
+      "duration": null,
+      "status": "active"
+    },
+    {
+      "id": "40",
+      "login_id": "admink",
+      "user_name": "Admin",
+      "login_time": "2026-02-09T17:49:42.277777+00:00",
+      "logout_time": null,
+      "last_activity": "2026-02-09T17:49:42.277788+00:00",
+      "duration": null,
+      "status": "active"
+    },
+    {
+      "id": "41",
+      "login_id": "900726",
+      "user_name": "Kshitij Dhameja",
+      "login_time": "2026-02-09T18:10:08.786207+00:00",
+      "logout_time": null,
+      "last_activity": "2026-02-09T18:10:08.786214+00:00",
+      "duration": null,
+      "status": "active"
+    },
+    {
+      "id": "42",
+      "login_id": "900726",
+      "user_name": "Kshitij Dhameja",
+      "login_time": "2026-02-09T18:10:33.676022+00:00",
+      "logout_time": null,
+      "last_activity": "2026-02-09T18:10:33.676030+00:00",
+      "duration": null,
+      "status": "active"
+    },
+    {
+      "id": "43",
+      "login_id": "900726",
+      "user_name": "Kshitij Dhameja",
+      "login_time": "2026-02-09T18:11:09.040118+00:00",
+      "logout_time": null,
+      "last_activity": "2026-02-09T18:11:09.040126+00:00",
+      "duration": null,
+      "status": "active"
+    },
+    {
+      "id": "44",
+      "login_id": "21290012",
+      "user_name": "Sharma Computers",
+      "login_time": "2026-02-09T18:11:18.836933+00:00",
+      "logout_time": null,
+      "last_activity": "2026-02-09T18:11:49.811196+00:00",
+      "duration": null,
+      "status": "active"
+    },
+    {
+      "id": "45",
+      "login_id": "21290012",
+      "user_name": "Sharma Computers",
+      "login_time": "2026-02-09T18:12:21.626207+00:00",
+      "logout_time": "2026-02-09T18:12:35.869851+00:00",
+      "last_activity": "2026-02-09T18:12:21.626215+00:00",
+      "duration": "00:00:14",
+      "status": "completed"
+    },
+    {
+      "id": "46",
+      "login_id": "admink",
+      "user_name": "Admin",
+      "login_time": "2026-02-09T18:13:45.663886+00:00",
+      "logout_time": null,
+      "last_activity": "2026-02-09T18:13:45.663892+00:00",
+      "duration": null,
+      "status": "active"
+    },
+    {
+      "id": "47",
+      "login_id": "21290012",
+      "user_name": "Sharma Computers",
+      "login_time": "2026-02-09T18:14:38.515878+00:00",
+      "logout_time": null,
+      "last_activity": "2026-02-09T18:15:10.499352+00:00",
+      "duration": null,
+      "status": "active"
+    },
+    {
+      "id": "48",
+      "login_id": "21290012",
+      "user_name": "Sharma Computers",
+      "login_time": "2026-02-09T18:19:36.205163+00:00",
+      "logout_time": null,
+      "last_activity": "2026-02-09T18:36:37.526321+00:00",
+      "duration": null,
+      "status": "active"
+    }
+  ]
+}

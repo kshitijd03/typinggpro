@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Test 60 Second Timer - TypingTest Pro</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            background: #f0f9ff;
+        }
+        .test-result {
+            background: white;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+            border: 2px solid #3b82f6;
+        }
+        .success { border-color: #10b981; background: #f0fdf4; }
+        .error { border-color: #ef4444; background: #fef2f2; }
+        button {
+            background: #3b82f6;
+            color: white;
+            padding: 12px 24px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+            margin: 10px 5px;
+        }
+        button:hover { background: #2563eb; }
+    </style>
+</head>
+<body>
+    <h1>TypingTest Pro - 60 Second Timer Test</h1>
+    
+    <h2>Test Checklist:</h2>
+    <div class="test-result">
+        <h3>✓ Requirements</h3>
+        <ul>
+            <li>Fixed-height viewport showing exactly 2 rows</li>
+            <li>CSS transform: translateY() for smooth scrolling (no browser scroll)</li>
+            <li>Auto-shift row-by-row like 10FastFingers</li>
+            <li>Timer starts on first keystroke</li>
+            <li>Timer stops at 60 seconds</li>
+            <li>Congratulations screen displays after 60 seconds</li>
+            <li>Score displayed in center: WPM, Accuracy, Correct/Wrong words</li>
+        </ul>
+    </div>
+
+    <h2>Manual Testing Steps:</h2>
+    <div class="test-result">
+        <h3>Step 1: Login</h3>
+        <p>Login with credentials: <code>900726 / kd@123</code></p>
+    </div>
+
+    <div class="test-result">
+        <h3>Step 2: Verify Initial State</h3>
+        <ul>
+            <li>Timer shows: <code>0s / 60s</code></li>
+            <li>Words display shows exactly 2 rows visible</li>
+            <li>First word highlighted in blue</li>
+        </ul>
+    </div>
+
+    <div class="test-result">
+        <h3>Step 3: Start Typing</h3>
+        <ul>
+            <li>Type the first word and press SPACE</li>
+            <li>Timer should start (1s, 2s, 3s...)</li>
+            <li>Correct word turns green, wrong word turns red</li>
+        </ul>
+    </div>
+
+    <div class="test-result">
+        <h3>Step 4: Test Row Scrolling</h3>
+        <ul>
+            <li>Continue typing words until you reach the 3rd row</li>
+            <li>The viewport should smoothly scroll up using CSS transform</li>
+            <li>Always keep exactly 2 rows visible</li>
+            <li>Current word should always be visible</li>
+        </ul>
+    </div>
+
+    <div class="test-result">
+        <h3>Step 5: Wait for 60 Seconds</h3>
+        <ul>
+            <li>Keep typing or wait until timer reaches 60 seconds</li>
+            <li>Timer should stop at 60 seconds</li>
+            <li>Input box should be disabled</li>
+        </ul>
+    </div>
+
+    <div class="test-result success">
+        <h3>Step 6: Verify Congratulations Screen</h3>
+        <ul>
+            <li>Screen should show: <strong>"🎉 Congratulations!"</strong></li>
+            <li>Display: WPM score (large)</li>
+            <li>Display: Accuracy percentage</li>
+            <li>Display: Correct words count (green)</li>
+            <li>Display: Wrong words count (red)</li>
+            <li>Display: Time taken (60 seconds)</li>
+            <li>"Try Again" button should be present</li>
+        </ul>
+    </div>
+
+    <h2>Quick Test Links:</h2>
+    <button onclick="window.open('http://localhost:3000', '_blank')">Open TypingTest Pro</button>
+    <button onclick="testAPI()">Test Backend API</button>
+
+    <div id="api-result"></div>
+
+    <script>
+        async function testAPI() {
+            const resultDiv = document.getElementById('api-result');
+            resultDiv.innerHTML = '<div class="test-result">Testing...</div>';
+            
+            try {
+                // Test login
+                const loginResponse = await fetch('http://localhost:8001/api/auth/login', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ login_id: '900726', password: 'kd@123' })
+                });
+                
+                const loginData = await loginResponse.json();
+                
+                if (loginData.token) {
+                    // Test words endpoint
+                    const wordsResponse = await fetch('http://localhost:8001/api/words', {
+                        headers: { 'Authorization': `Bearer ${loginData.token}` }
+                    });
+                    
+                    const wordsData = await wordsResponse.json();
+                    
+                    resultDiv.innerHTML = `
+                        <div class="test-result success">
+                            <h3>✓ API Test Successful</h3>
+                            <p>Login: OK</p>
+                            <p>User: ${loginData.user_name}</p>
+                            <p>Words loaded: ${wordsData.words.length}</p>
+                        </div>
+                    `;
+                } else {
+                    throw new Error('Login failed');
+                }
+            } catch (error) {
+                resultDiv.innerHTML = `
+                    <div class="test-result error">
+                        <h3>✗ API Test Failed</h3>
+                        <p>${error.message}</p>
+                    </div>
+                `;
+            }
+        }
+    </script>
+
+    <h2>Expected Behavior Summary:</h2>
+    <div class="test-result">
+        <h3>Viewport Behavior (10FastFingers Style)</h3>
+        <ul>
+            <li><strong>Fixed Height:</strong> Container height = 120px (exactly 2 rows)</li>
+            <li><strong>Smooth Scrolling:</strong> Uses <code>transform: translateY()</code> with transition</li>
+            <li><strong>Row Detection:</strong> Calculates rows based on word positions</li>
+            <li><strong>Auto-scroll:</strong> When active word moves to new row, container shifts up</li>
+            <li><strong>No Browser Scroll:</strong> overflow: hidden, no scrollIntoView()</li>
+        </ul>
+    </div>
+
+    <div class="test-result success">
+        <h3>Timer Behavior</h3>
+        <ul>
+            <li><strong>Start:</strong> First keystroke triggers timer</li>
+            <li><strong>Duration:</strong> Runs for exactly 60 seconds</li>
+            <li><strong>Stop:</strong> Auto-stops at 60s, shows results immediately</li>
+            <li><strong>Display:</strong> Shows "Xs / 60s" format</li>
+        </ul>
+    </div>
+</body>
+</html>

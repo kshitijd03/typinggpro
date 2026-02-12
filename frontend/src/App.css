@@ -1,0 +1,50 @@
+@font-face {
+  font-family: 'Devlys010';
+  src: local('Devlys 010'), local('Devlys010'),
+       url('data:font/truetype;charset=utf-8;base64,') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Certificate fonts - loaded from public folder via JS */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 14px; /* Reduced from default 16px for slightly smaller UI */
+}
+
+@media (min-width: 1200px) {
+  html {
+    font-size: 15px;
+  }
+}
+
+@media (min-width: 1600px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.App {
+  min-height: 100vh;
+}
+
+.hindi-text {
+  font-family: 'Krutidev 010', 'Devlys 010', 'Devlys010', 'Kruti Dev 010', monospace !important;
+  font-size: 1.3em !important;
+  letter-spacing: 0.5px;
+  line-height: 1.6;
+}
